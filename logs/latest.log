@@ -1,0 +1,105 @@
+[02:59:01] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.2+10-LTS; Microsoft Microsoft-13053558) on Linux 6.8.0-1044-azure (amd64)
+[02:59:01] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-130-ver/1.21.11@c5a2736 (2026-04-11T11:14:19Z) for Minecraft 1.21.11
+[02:59:02] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[02:59:04] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
+[02:59:04] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (2):
+ - Geyser-Spigot (2.9.5-SNAPSHOT), floodgate (2.2.5-SNAPSHOT (b132-5a72b6a))
+[02:59:12] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[02:59:16] [ServerMain/INFO]: Loaded 1470 recipes
+[02:59:16] [ServerMain/INFO]: Loaded 1584 advancements
+[02:59:16] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[02:59:16] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 746.7ms
+[02:59:17] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[02:59:17] [Server thread/INFO]: Loading properties
+[02:59:17] [Server thread/INFO]: This server is running Paper version 1.21.11-130-ver/1.21.11@c5a2736 (2026-04-11T11:14:19Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[02:59:17] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[02:59:17] [Server thread/INFO]: Using 4 threads for Netty based IO
+[02:59:17] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[02:59:19] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[02:59:20] [Server thread/INFO]: Default game type: SURVIVAL
+[02:59:20] [Server thread/INFO]: Generating keypair
+[02:59:20] [Server thread/INFO]: Starting Minecraft server on *:25565
+[02:59:21] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[02:59:21] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[02:59:21] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.5-SNAPSHOT (b132-5a72b6a)
+[02:59:23] [Server thread/WARN]: [floodgate] en_ is not a supported Floodgate language.
+[02:59:23] [Server thread/INFO]: [floodgate] Took 1,578ms to boot Floodgate
+[02:59:23] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.9.5-SNAPSHOT
+[02:59:24] [Server thread/INFO]: [Geyser-Spigot] Loading extensions...
+[02:59:24] [Server thread/INFO]: [Geyser-Spigot] Loaded 0 extension(s)
+[02:59:24] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[02:59:24] [Server thread/INFO]: Preparing level "world"
+[02:59:24] [Server thread/INFO]: [ca.spottedleaf.moonrise.common.util.MoonriseConstants] NUMA enable flag is not set; however there is NUMA interaction support for this OS.
+[02:59:24] [Server thread/INFO]: [ca.spottedleaf.moonrise.common.util.MoonriseConstants] Detected 1 NUMA nodes.
+[02:59:25] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[02:59:25] [Server thread/INFO]: Prepared spawn area in 1 ms
+[02:59:25] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[02:59:25] [Server thread/INFO]: Prepared spawn area in 5 ms
+[02:59:25] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[02:59:25] [Server thread/INFO]: Prepared spawn area in 5 ms
+[02:59:25] [Server thread/INFO]: Done preparing level "world" (1.196s)
+[02:59:25] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b132-5a72b6a)
+[02:59:26] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.9.5-SNAPSHOT
+[02:59:30] [Server thread/INFO]: [spark] Starting background profiler...
+[02:59:31] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[02:59:31] [Server thread/INFO]: [Geyser-Spigot] 
+[02:59:31] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser version 2.9.5-b1129 (git-master-864c62c)
+[02:59:31] [Server thread/INFO]: [Geyser-Spigot] 
+[02:59:31] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[02:59:40] [GeyserServer-3-1/INFO]: [Geyser-Spigot] Started Geyser on UDP port 19132
+[02:59:40] [Server thread/INFO]: [Geyser-Spigot] Done (9.023s)! Run /geyser help for help!
+[02:59:40] [Server thread/INFO]: Running delayed init tasks
+[02:59:40] [Server thread/INFO]: Done (40.304s)! For help, type "help"
+[02:59:42] [User Authenticator #0/INFO]: UUID of player shoccdarct is 6af41d57-75fb-40e6-8c18-185a64736101
+[02:59:46] [Server thread/INFO]: shoccdarct joined the game
+[02:59:46] [Server thread/INFO]: shoccdarct[/127.226.71.116:59597] logged in with entity id 79 at ([world]-104.25298047712423, 82.61220442586945, -178.94357887976975)
+[03:00:50] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] Player connected with username THXGaming9178 (944)
+[03:00:50] [localSession-7-2/INFO]: [Geyser-Spigot] THXGaming9178 (logged in as: THXGaming9178) has connected to the Java server
+[03:00:50] [Server thread/INFO]: [floodgate] Floodgate player logged in as .THXGaming9178 joined (UUID: 00000000-0000-0000-0009-01f3a061e321)
+[03:00:50] [Server thread/INFO]: .THXGaming9178 joined the game
+[03:00:50] [Server thread/INFO]: .THXGaming9178[/127.75.205.176:0] logged in with entity id 280 at ([world]-103.407906, 84.35831, -179.57162)
+[03:02:52] [Server thread/INFO]: Stopping server
+[03:02:52] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.9.5-SNAPSHOT
+[03:02:52] [Server thread/INFO]: [Geyser-Spigot] Shutting down Geyser.
+[03:02:52] [Server thread/INFO]: [Geyser-Spigot] Kicking 1 player(s)
+[03:02:52] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgate player logged in as .THXGaming9178 disconnected
+[03:02:52] [Server thread/INFO]: [Geyser-Spigot] THXGaming9178 has disconnected from the Java server because of Geyser Proxy shutting down.
+[03:02:52] [Server thread/INFO]: [Geyser-Spigot] Kicked all players!
+[03:02:52] [Server thread/INFO]: [Geyser-Spigot] Geyser shutdown successfully.
+[03:02:52] [Server thread/INFO]: [floodgate] Disabling floodgate v2.2.5-SNAPSHOT (b132-5a72b6a)
+[03:02:52] [Server thread/INFO]: Saving players
+[03:02:52] [Server thread/INFO]: shoccdarct lost connection: Server closed
+[03:02:52] [Server thread/INFO]: shoccdarct left the game
+[03:02:52] [Server thread/INFO]: .THXGaming9178 lost connection: Server closed
+[03:02:52] [Server thread/INFO]: .THXGaming9178 left the game
+[03:02:52] [WebSocketConnectReadThread-75/INFO]: [Geyser-Spigot] The skin uploader has been closed
+[03:02:53] [Server thread/INFO]: Saving worlds
+[03:02:53] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[03:02:53] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[03:02:53] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[03:02:53] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Saved 1082 block chunks, 650 entity chunks, 0 poi chunks in world 'world' in 3.83s
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[03:02:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[03:02:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.00s
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[03:02:56] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[03:02:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[03:02:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03:02:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[03:02:56] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[03:02:56] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[03:02:56] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[03:02:56] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[03:02:56] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

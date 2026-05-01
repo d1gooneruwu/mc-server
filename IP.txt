@@ -1,0 +1,2 @@
+JAVA: among-westminster.gl.joinmc.link
+BEDROCK: among-westminster.gl.at.ply.gg:7928
